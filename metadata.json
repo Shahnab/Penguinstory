@@ -1,0 +1,5 @@
+{
+  "name": "Penguin Story",
+  "description": "A 3D visualization tool for tracking penguin movements in the Antarctic region using GPS telemetry data.",
+  "requestFramePermissions": []
+}
